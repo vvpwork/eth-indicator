@@ -1,0 +1,144 @@
+2025-08-24 12:16:53,335 - __main__ - INFO - ETH Trader initialized
+2025-08-24 12:16:53,335 - __main__ - INFO - Generating trading signal...
+2025-08-24 12:16:54,408 - __main__ - INFO - Fetched 2146 records from Yahoo Finance
+2025-08-24 12:16:54,420 - __main__ - INFO - Signal generated: ⚪ NEUTRAL (Confidence: 51.00%)
+2025-08-24 12:16:54,420 - __main__ - INFO - Signal saved to eth_trading_signals.json
+2025-08-24 12:16:54,420 - __main__ - WARNING - Telegram not configured
+2025-08-24 12:31:13,216 - __main__ - INFO - ETH Trader initialized
+2025-08-24 12:31:13,216 - __main__ - INFO - Generating trading signal...
+2025-08-24 12:31:13,894 - __main__ - INFO - Fetched 2146 records from Yahoo Finance
+2025-08-24 12:31:13,899 - __main__ - INFO - Signal generated: ⚪ NEUTRAL (Confidence: 59.00%)
+2025-08-24 12:31:13,899 - __main__ - INFO - Signal saved to eth_trading_signals.json
+2025-08-24 12:31:13,900 - __main__ - INFO - Signal confidence 59.00% below threshold 65.00%
+2025-08-24 12:31:27,797 - __main__ - INFO - ETH Trader initialized
+2025-08-24 12:31:27,797 - __main__ - INFO - Generating trading signal...
+2025-08-24 12:31:28,470 - __main__ - INFO - Fetched 2146 records from Yahoo Finance
+2025-08-24 12:31:28,478 - __main__ - INFO - Signal generated: ⚪ NEUTRAL (Confidence: 59.00%)
+2025-08-24 12:31:28,478 - __main__ - INFO - Signal saved to eth_trading_signals.json
+2025-08-24 12:31:28,478 - __main__ - INFO - Signal confidence 59.00% below threshold 65.00%
+2025-08-24 12:31:43,447 - __main__ - INFO - ETH Trader initialized
+2025-08-24 12:31:43,448 - __main__ - INFO - Generating trading signal...
+2025-08-24 12:31:44,143 - __main__ - INFO - Fetched 2146 records from Yahoo Finance
+2025-08-24 12:31:44,149 - __main__ - INFO - Signal generated: ⚪ NEUTRAL (Confidence: 59.00%)
+2025-08-24 12:31:44,150 - __main__ - INFO - Signal saved to eth_trading_signals.json
+2025-08-24 12:31:44,405 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8488292400:AAH2gZDphjJWMDf_h028bt2nlO-ZR0LbX3g/sendMessage "HTTP/1.1 200 OK"
+2025-08-24 12:31:44,406 - __main__ - INFO - Telegram alert sent successfully
+2025-08-24 12:38:39,794 - __main__ - INFO - ETH Trader initialized
+2025-08-24 12:38:39,794 - __main__ - INFO - Generating trading signal...
+2025-08-24 12:38:40,560 - __main__ - INFO - Fetched 2146 records from Yahoo Finance
+2025-08-24 12:38:40,568 - __main__ - INFO - Signal generated: ⚪ NEUTRAL (Confidence: 59.00%)
+2025-08-24 12:38:40,570 - __main__ - INFO - Signal saved to eth_trading_signals.json
+2025-08-24 12:38:40,570 - __main__ - INFO - Signal confidence 59.00% below threshold 65.00%
+2025-08-24 12:40:39,217 - __main__ - INFO - ETH Trader initialized
+2025-08-24 12:40:39,218 - __main__ - INFO - Generating trading signal...
+2025-08-24 12:40:39,949 - __main__ - INFO - Fetched 2146 records from Yahoo Finance
+2025-08-24 12:40:39,958 - __main__ - INFO - Signal generated: ⚪ NEUTRAL (Confidence: 59.00%)
+2025-08-24 12:40:39,959 - __main__ - INFO - Signal saved to eth_trading_signals.json
+2025-08-24 12:40:39,959 - __main__ - INFO - Signal confidence 59.00% below threshold 65.00%
+2025-08-24 12:42:04,099 - __main__ - INFO - ETH Trader initialized
+2025-08-24 12:42:04,099 - __main__ - INFO - Generating trading signal...
+2025-08-24 12:42:04,872 - __main__ - INFO - Fetched 2146 records from Yahoo Finance
+2025-08-24 12:42:04,877 - __main__ - INFO - Signal generated: ⚪ NEUTRAL (Confidence: 59.00%)
+2025-08-24 12:42:04,878 - __main__ - INFO - Signal saved to eth_trading_signals.json
+2025-08-24 12:42:04,878 - __main__ - INFO - Signal confidence 59.00% below threshold 65.00%
+2025-08-24 09:46:59,680 - __main__ - INFO - ETH Trader initialized
+2025-08-24 09:46:59,681 - __main__ - INFO - Starting continuous monitoring (interval: 30 minutes)
+2025-08-24 09:46:59,681 - __main__ - INFO - Generating trading signal...
+2025-08-24 09:46:59,682 - yfinance - INFO - Failed to create TzCache, reason: Error creating TzCache folder: '/home/ethtrader/.cache/py-yfinance' reason: [Errno 13] Permission denied: '/home/ethtrader'. TzCache will not be used. Tip: You can direct cache to use a different location with 'set_tz_cache_location(mylocation)'
+2025-08-24 09:46:59,682 - yfinance - INFO - Failed to create CookieCache, reason: Error creating CookieCache folder: '/home/ethtrader/.cache/py-yfinance' reason: [Errno 13] Permission denied: '/home/ethtrader'. CookieCache will not be used. Tip: You can direct cache to use a different location with 'set_tz_cache_location(mylocation)'
+2025-08-24 09:47:00,784 - __main__ - INFO - Fetched 2146 records from Yahoo Finance
+2025-08-24 09:47:00,824 - __main__ - INFO - Signal generated: ⚪ NEUTRAL (Confidence: 59.00%)
+2025-08-24 09:47:00,827 - __main__ - INFO - Signal saved to eth_trading_signals.json
+2025-08-24 09:47:00,827 - __main__ - INFO - Signal confidence 59.00% below threshold 65.00%
+2025-08-24 09:47:00,828 - __main__ - INFO - Sleeping for 30 minutes...
+2025-08-24 12:54:59,270 - __main__ - INFO - ETH Trader initialized
+2025-08-24 12:54:59,271 - __main__ - INFO - Generating trading signal...
+2025-08-24 12:54:59,939 - __main__ - INFO - Fetched 2146 records from Yahoo Finance
+2025-08-24 12:54:59,946 - __main__ - INFO - Signal generated: ⚪ NEUTRAL (Confidence: 59.00%)
+2025-08-24 12:54:59,947 - __main__ - INFO - Signal saved to eth_trading_signals.json
+2025-08-24 12:55:00,132 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8488292400:AAH2gZDphjJWMDf_h028bt2nlO-ZR0LbX3g/sendMessage "HTTP/1.1 403 Forbidden"
+2025-08-24 12:55:00,132 - __main__ - ERROR - Telegram error: Forbidden: bots can't send messages to bots
+2025-08-24 12:57:31,822 - __main__ - INFO - ETH Trader initialized
+2025-08-24 12:57:31,822 - __main__ - INFO - Generating trading signal...
+2025-08-24 12:57:32,553 - __main__ - INFO - Fetched 2146 records from Yahoo Finance
+2025-08-24 12:57:32,560 - __main__ - INFO - Signal generated: ⚪ NEUTRAL (Confidence: 59.00%)
+2025-08-24 12:57:32,562 - __main__ - INFO - Signal saved to eth_trading_signals.json
+2025-08-24 12:57:32,742 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8488292400:AAH2gZDphjJWMDf_h028bt2nlO-ZR0LbX3g/sendMessage "HTTP/1.1 200 OK"
+2025-08-24 12:57:32,744 - __main__ - INFO - Telegram alert sent successfully
+2025-08-24 09:58:59,482 - __main__ - INFO - ETH Trader initialized
+2025-08-24 09:58:59,482 - __main__ - INFO - Starting continuous monitoring (interval: 30 minutes)
+2025-08-24 09:58:59,482 - __main__ - INFO - Generating trading signal...
+2025-08-24 09:58:59,483 - yfinance - INFO - Failed to create TzCache, reason: Error creating TzCache folder: '/home/ethtrader/.cache/py-yfinance' reason: [Errno 13] Permission denied: '/home/ethtrader'. TzCache will not be used. Tip: You can direct cache to use a different location with 'set_tz_cache_location(mylocation)'
+2025-08-24 09:58:59,483 - yfinance - INFO - Failed to create CookieCache, reason: Error creating CookieCache folder: '/home/ethtrader/.cache/py-yfinance' reason: [Errno 13] Permission denied: '/home/ethtrader'. CookieCache will not be used. Tip: You can direct cache to use a different location with 'set_tz_cache_location(mylocation)'
+2025-08-24 09:59:00,723 - __main__ - INFO - Fetched 2146 records from Yahoo Finance
+2025-08-24 09:59:00,741 - __main__ - INFO - Signal generated: ⚪ NEUTRAL (Confidence: 59.00%)
+2025-08-24 09:59:00,744 - __main__ - INFO - Signal saved to eth_trading_signals.json
+2025-08-24 09:59:00,744 - __main__ - INFO - Signal confidence 59.00% below threshold 65.00%
+2025-08-24 09:59:00,745 - __main__ - INFO - Sleeping for 30 minutes...
+2025-08-24 10:01:02,171 - __main__ - INFO - ETH Trader initialized
+2025-08-24 10:01:02,172 - __main__ - INFO - Starting continuous monitoring (interval: 30 minutes)
+2025-08-24 10:01:02,172 - __main__ - INFO - Generating trading signal...
+2025-08-24 10:01:02,173 - yfinance - INFO - Failed to create TzCache, reason: Error creating TzCache folder: '/home/ethtrader/.cache/py-yfinance' reason: [Errno 13] Permission denied: '/home/ethtrader'. TzCache will not be used. Tip: You can direct cache to use a different location with 'set_tz_cache_location(mylocation)'
+2025-08-24 10:01:02,173 - yfinance - INFO - Failed to create CookieCache, reason: Error creating CookieCache folder: '/home/ethtrader/.cache/py-yfinance' reason: [Errno 13] Permission denied: '/home/ethtrader'. CookieCache will not be used. Tip: You can direct cache to use a different location with 'set_tz_cache_location(mylocation)'
+2025-08-24 10:01:03,399 - __main__ - INFO - Fetched 2147 records from Yahoo Finance
+2025-08-24 10:01:03,409 - __main__ - INFO - Signal generated: ⚪ NEUTRAL (Confidence: 51.00%)
+2025-08-24 10:01:03,411 - __main__ - INFO - Signal saved to eth_trading_signals.json
+2025-08-24 10:01:03,660 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8488292400:AAH2gZDphjJWMDf_h028bt2nlO-ZR0LbX3g/sendMessage "HTTP/1.1 200 OK"
+2025-08-24 10:01:03,662 - __main__ - INFO - Telegram alert sent successfully
+2025-08-24 10:01:03,662 - __main__ - INFO - Sleeping for 30 minutes...
+2025-08-24 10:31:03,742 - __main__ - INFO - Generating trading signal...
+2025-08-24 10:31:04,715 - __main__ - INFO - Fetched 2147 records from Yahoo Finance
+2025-08-24 10:31:04,728 - __main__ - INFO - Signal generated: ⚪ NEUTRAL (Confidence: 49.00%)
+2025-08-24 10:31:04,790 - __main__ - INFO - Signal saved to eth_trading_signals.json
+2025-08-24 10:31:05,059 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8488292400:AAH2gZDphjJWMDf_h028bt2nlO-ZR0LbX3g/sendMessage "HTTP/1.1 200 OK"
+2025-08-24 10:31:05,067 - __main__ - INFO - Telegram alert sent successfully
+2025-08-24 10:31:05,068 - __main__ - INFO - Sleeping for 30 minutes...
+2025-08-24 11:01:05,153 - __main__ - INFO - Generating trading signal...
+2025-08-24 11:01:05,923 - __main__ - INFO - Fetched 2148 records from Yahoo Finance
+2025-08-24 11:01:05,931 - __main__ - INFO - Signal generated: ⚪ NEUTRAL (Confidence: 35.00%)
+2025-08-24 11:01:05,935 - __main__ - INFO - Signal saved to eth_trading_signals.json
+2025-08-24 11:01:06,335 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8488292400:AAH2gZDphjJWMDf_h028bt2nlO-ZR0LbX3g/sendMessage "HTTP/1.1 200 OK"
+2025-08-24 11:01:06,339 - __main__ - INFO - Telegram alert sent successfully
+2025-08-24 11:01:06,340 - __main__ - INFO - Sleeping for 30 minutes...
+2025-08-24 11:31:06,493 - __main__ - INFO - Generating trading signal...
+2025-08-24 11:31:08,218 - __main__ - INFO - Fetched 2148 records from Yahoo Finance
+2025-08-24 11:31:08,224 - __main__ - INFO - Signal generated: ⚪ NEUTRAL (Confidence: 43.00%)
+2025-08-24 11:31:08,227 - __main__ - INFO - Signal saved to eth_trading_signals.json
+2025-08-24 11:31:08,440 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8488292400:AAH2gZDphjJWMDf_h028bt2nlO-ZR0LbX3g/sendMessage "HTTP/1.1 200 OK"
+2025-08-24 11:31:08,442 - __main__ - INFO - Telegram alert sent successfully
+2025-08-24 11:31:08,442 - __main__ - INFO - Sleeping for 30 minutes...
+2025-08-24 12:01:08,552 - __main__ - INFO - Generating trading signal...
+2025-08-24 12:01:09,503 - __main__ - INFO - Fetched 2149 records from Yahoo Finance
+2025-08-24 12:01:09,510 - __main__ - INFO - Signal generated: ⚪ NEUTRAL (Confidence: 41.00%)
+2025-08-24 12:01:09,513 - __main__ - INFO - Signal saved to eth_trading_signals.json
+2025-08-24 12:01:09,764 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8488292400:AAH2gZDphjJWMDf_h028bt2nlO-ZR0LbX3g/sendMessage "HTTP/1.1 200 OK"
+2025-08-24 12:01:09,766 - __main__ - INFO - Telegram alert sent successfully
+2025-08-24 12:01:09,766 - __main__ - INFO - Sleeping for 30 minutes...
+2025-08-24 12:31:09,808 - __main__ - INFO - Generating trading signal...
+2025-08-24 12:31:10,581 - __main__ - INFO - Fetched 2149 records from Yahoo Finance
+2025-08-24 12:31:10,589 - __main__ - INFO - Signal generated: ⚪ NEUTRAL (Confidence: 43.00%)
+2025-08-24 12:31:10,592 - __main__ - INFO - Signal saved to eth_trading_signals.json
+2025-08-24 12:31:10,776 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8488292400:AAH2gZDphjJWMDf_h028bt2nlO-ZR0LbX3g/sendMessage "HTTP/1.1 200 OK"
+2025-08-24 12:31:10,780 - __main__ - INFO - Telegram alert sent successfully
+2025-08-24 12:31:10,780 - __main__ - INFO - Sleeping for 30 minutes...
+2025-08-24 13:01:10,935 - __main__ - INFO - Generating trading signal...
+2025-08-24 13:01:14,728 - __main__ - INFO - Fetched 2150 records from Yahoo Finance
+2025-08-24 13:01:14,738 - __main__ - INFO - Signal generated: ⚪ NEUTRAL (Confidence: 41.00%)
+2025-08-24 13:01:14,742 - __main__ - INFO - Signal saved to eth_trading_signals.json
+2025-08-24 13:01:16,278 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8488292400:AAH2gZDphjJWMDf_h028bt2nlO-ZR0LbX3g/sendMessage "HTTP/1.1 200 OK"
+2025-08-24 13:01:16,281 - __main__ - INFO - Telegram alert sent successfully
+2025-08-24 13:01:16,282 - __main__ - INFO - Sleeping for 30 minutes...
+2025-08-24 13:31:16,370 - __main__ - INFO - Generating trading signal...
+2025-08-24 13:31:17,140 - __main__ - INFO - Fetched 2150 records from Yahoo Finance
+2025-08-24 13:31:17,148 - __main__ - INFO - Signal generated: ⚪ NEUTRAL (Confidence: 59.00%)
+2025-08-24 13:31:17,151 - __main__ - INFO - Signal saved to eth_trading_signals.json
+2025-08-24 13:31:17,395 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8488292400:AAH2gZDphjJWMDf_h028bt2nlO-ZR0LbX3g/sendMessage "HTTP/1.1 200 OK"
+2025-08-24 13:31:17,397 - __main__ - INFO - Telegram alert sent successfully
+2025-08-24 13:31:17,397 - __main__ - INFO - Sleeping for 30 minutes...
+2025-08-24 14:01:17,442 - __main__ - INFO - Generating trading signal...
+2025-08-24 14:01:18,233 - __main__ - INFO - Fetched 2150 records from Yahoo Finance
+2025-08-24 14:01:18,241 - __main__ - INFO - Signal generated: ⚪ NEUTRAL (Confidence: 59.00%)
+2025-08-24 14:01:18,245 - __main__ - INFO - Signal saved to eth_trading_signals.json
+2025-08-24 14:01:18,470 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8488292400:AAH2gZDphjJWMDf_h028bt2nlO-ZR0LbX3g/sendMessage "HTTP/1.1 200 OK"
+2025-08-24 14:01:18,473 - __main__ - INFO - Telegram alert sent successfully
+2025-08-24 14:01:18,473 - __main__ - INFO - Sleeping for 30 minutes...

@@ -1,0 +1,57 @@
+version: '3.8'
+
+services:
+  eth-trading-bot:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: eth-trading-bot
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      - TZ=UTC
+    volumes:
+      # Persist logs and data
+      - ./logs:/app/logs
+      - ./data:/app/data
+      - ./eth_trading_signals.json:/app/eth_trading_signals.json
+      - ./eth_trading.log:/app/eth_trading.log
+    networks:
+      - eth-trading-network
+    healthcheck:
+      test: ["CMD", "python", "-c", "import os; exit(0 if os.path.exists('eth_trading_signals.json') else 1)"]
+      interval: 60s
+      timeout: 30s
+      retries: 3
+      start_period: 30s
+    labels:
+      - "traefik.enable=false"
+      - "com.docker.compose.project=eth-trading-bot"
+
+  # Optional: Log monitoring with lightweight container
+  log-viewer:
+    image: amir20/dozzle:latest
+    container_name: eth-log-viewer
+    restart: unless-stopped
+    ports:
+      - "8080:8080"
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock:ro
+    environment:
+      - DOZZLE_LEVEL=info
+      - DOZZLE_TAILSIZE=300
+    networks:
+      - eth-trading-network
+    profiles:
+      - monitoring
+    depends_on:
+      - eth-trading-bot
+
+networks:
+  eth-trading-network:
+    driver: bridge
+
+volumes:
+  eth-trading-data:
+    driver: local
